@@ -1,15 +1,23 @@
 
-# Auto Fix 5Ghz Modem
+# Auto Fix 5Ghz Router
 
-## Descrizione
+## Description
 
-Uno script ancora incompleto.
+An unfinished automation project.
 
-Tempo fa notavo che la rete tramite WiFi del Router non performava abbastanza fino a staccarsi quasi del tutto.  
-Ho indagato e tra le varie motivazioni ho scoperto anche che la frequenza 5GHz può generare interferenze o problematiche varie alla 2.4Ghz, soprattutto a una certa distanza e a quei dispositivi che necessitano obbligatoriamente della 2.4Ghz.
+Some time ago, I noticed that my router's Wi-Fi connection was experiencing poor performance, occasionally becoming almost completely unstable.
 
-Da quel momento l'ho spenta ma per motivi esterni torna ogni tot a riaccendersi, cominciando così ad attendere che si riaccendesse per andare a disabilitarla maunualmente subito dopo.
+After investigating the issue, I discovered that the 5 GHz band could potentially contribute to interference or connectivity issues, particularly with 2.4 GHz-only devices and at greater distances from the router.
 
-Dopo tutta questa manualità, nasce l'esigenza di dover automatizzare il tutto, grazie all'utilizzo della Libreria "selenium".
+I decided to disable the 5 GHz band. However, due to external factors, it would periodically become enabled again, forcing me to manually access the router's settings and disable it once more.
 
-Lo Script si occupa di entrare effettuando il login, andare a spegnere la 5GHz e riavviare il Router.
+After dealing with this repetitive process, I decided to automate the entire procedure using Python and the `selenium` library.
+
+The script automatically:
+1. Accesses the router's administration panel.
+2. Logs in using the configured credentials.
+3. Navigates to the Wi-Fi settings.
+4. Disables the 5 GHz frequency band.
+5. Restarts the router.
+
+The project is still incomplete, but it has also been a valuable opportunity to experiment with browser automation using Python and Selenium.
