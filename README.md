@@ -1,5 +1,5 @@
 
-# Auto Fix 5Ghz Router
+# AutoFix 5Ghz Router
 
 ## Description
 
